@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <g fill="#155357">
+    <path id="hoja" d="M20 16C16 13 13 10 13 7a7 7 0 1 1 14 0c0 3-3 6-7 9Z"/>
+    <use href="#hoja" transform="rotate(90 20 20)"/>
+    <use href="#hoja" transform="rotate(180 20 20)"/>
+    <use href="#hoja" transform="rotate(270 20 20)"/>
+  </g>
+  <circle cx="20" cy="20" r="2.8" fill="#cc6036"/>
+</svg>

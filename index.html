@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es-SV">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Molly · Salud Familiar</title>
+  <meta name="description" content="Escuchá a Molly y probá una llamada de seguimiento familiar en español. Tres respuestas de ejemplo se convierten en una nota para la familia.">
+  <meta name="theme-color" content="#fbfaf6">
+  <link rel="icon" href="media/marca.svg">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="marca" href="./"><img src="media/marca.svg" width="34" height="34" alt="">Salud Familiar</a>
+  <a class="codigo" href="https://github.com/RauPro/molly-salud-familiar" target="_blank" rel="noopener">Ver código <svg viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+</header>
+<main>
+  <section id="contenido" aria-live="polite">
+    <div id="portada">
+      <p class="etiqueta">Demo interactiva</p>
+      <h1>Una llamada<br>con <em>Molly.</em></h1>
+      <p class="bajada">Escuchá a Molly, elegí cómo respondería Clara y descubrí qué nota recibe su familia al terminar la llamada.</p>
+      <div class="acciones">
+        <button id="iniciar" class="principal"><svg viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.7 9 8 16.3 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2c-3-1.5-5.5-4-7-7l2-2-2-5Z"/></svg>Iniciar demo</button>
+        <button id="ver"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3Z"/></svg>Ver video <small>0:30</small></button>
+      </div>
+      <p class="nota">Datos ficticios · Sin micrófono ni llamadas reales</p>
+    </div>
+    <div id="turno" hidden>
+      <p class="etiqueta" id="paso"></p>
+      <h2 id="pregunta" tabindex="-1"></h2>
+      <p class="instruccion">Elegí una respuesta para Clara Montes</p>
+      <div id="opciones"></div>
+      <button class="volver" data-reset>Cancelar demo</button>
+    </div>
+    <div id="final" hidden>
+      <p class="etiqueta">Clara Montes · Datos ficticios</p>
+      <h2 tabindex="-1">Nota para la familia</h2>
+      <dl id="resumen"></dl>
+      <p class="nota">Borrador para revisar. Solo se conserva en esta página.</p>
+      <div class="acciones">
+        <button class="principal" id="descargar">Descargar nota</button>
+        <button data-reset>Volver al inicio</button>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <img class="lago" src="media/lago.webp" alt="Una casa entre cafetales frente a un lago rodeado de montañas.">
+    <div class="reproductor">
+      <button id="play" aria-label="Escuchar muestra de Molly">
+        <svg viewBox="0 0 24 24" id="icono"><path d="M7 4v16l13-8Z"/></svg>
+      </button>
+      <div class="pista">
+        <div class="linea"><strong id="nombrePista">Escuchá a Molly</strong><span id="tiempo">0:19</span></div>
+        <div id="onda" aria-hidden="true"></div>
+      </div>
+      <audio preload="metadata" src="media/Molly-demo.mp3"></audio>
+    </div>
+  </aside>
+</main>
+<footer><span>Salud Familiar · Raúl Guillén</span><span>Voz de Molly con <b>ElevenLabs</b></span></footer>
+<dialog aria-label="Recorrido de Salud Familiar">
+  <button id="cerrar" autofocus>Cerrar video <span aria-hidden="true">×</span></button>
+  <video controls playsinline preload="none" src="media/Salud-Familiar-30s.mp4" aria-describedby="leyenda"></video>
+  <p id="leyenda">Recorrido de 30 segundos por el historial, los documentos y las búsquedas de Clara. Datos simulados y música instrumental.</p>
+</dialog>
+</body>
+</html>
